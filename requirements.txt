@@ -1,0 +1,8 @@
+pandas
+matplotlib
+seaborn
+requests
+streamlit
+plotly
+fpdf2
+scikit-learn

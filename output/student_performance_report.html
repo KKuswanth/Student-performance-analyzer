@@ -1,0 +1,110 @@
+
+    <!doctype html>
+    <html lang="en">
+    <head>
+      <meta charset="utf-8"/>
+      <meta name="viewport" content="width=device-width, initial-scale=1"/>
+      <title>Student Performance Analyzer Report</title>
+      <style>
+        body {
+          margin: 0;
+          font-family: Arial, Helvetica, sans-serif;
+          background: linear-gradient(120deg, #f5f7ff, #eef8ff);
+          color: #1f2937;
+        }
+        .container {
+          max-width: 1200px;
+          margin: 0 auto;
+          padding: 24px;
+        }
+        .hero {
+          background: #111827;
+          color: #f9fafb;
+          border-radius: 16px;
+          padding: 24px;
+          box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        .hero h1 {
+          margin: 0 0 10px 0;
+          font-size: 32px;
+        }
+        .hero p {
+          margin: 0;
+          opacity: 0.9;
+        }
+        .grid {
+          display: grid;
+          gap: 18px;
+          grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+          margin-top: 24px;
+        }
+        .card {
+          background: #ffffff;
+          border-radius: 14px;
+          padding: 18px;
+          box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+        .card h2, .card h3 {
+          margin-top: 0;
+        }
+        .chart-card img {
+          width: 100%;
+          border-radius: 8px;
+          border: 1px solid #e5e7eb;
+        }
+        ul {
+          padding-left: 18px;
+          margin-bottom: 0;
+        }
+        li {
+          margin-bottom: 10px;
+          line-height: 1.45;
+        }
+      </style>
+    </head>
+    <body>
+      <div class="container">
+        <section class="hero">
+          <h1>Student Performance Data Analyzer</h1>
+          <p>Automated analysis report for <strong>1000</strong> students with visual trends and actionable insights.</p>
+        </section>
+
+        <section class="grid">
+          <div class="card">
+            <h2>Key Insights</h2>
+            <ul>
+              <li><strong>Overall Performance:</strong> The average student score across math, reading, and writing is 67.77.</li>
+<li><strong>High Achiever Threshold:</strong> Students in the top quartile score at least 77.7 on average.</li>
+<li><strong>Impact of Test Preparation:</strong> Test preparation shows a score lift of 7.63 points on average between best and worst performing groups.</li>
+<li><strong>Reading-Writing Relationship:</strong> Reading and writing scores are strongly correlated (r = 0.95), suggesting shared literacy skills.</li>
+<li><strong>Group Difference Snapshot:</strong> The current dataset shows an average score gap of 3.73 points between gender groups.</li>
+            </ul>
+          </div>
+
+        <div class="card chart-card">
+            <h3>Avg Score Distribution</h3>
+            <img src="avg_score_distribution.png" alt="avg_score_distribution">
+        </div>
+
+
+        <div class="card chart-card">
+            <h3>Subject Scores By Prep</h3>
+            <img src="subject_scores_by_prep.png" alt="subject_scores_by_prep">
+        </div>
+
+
+        <div class="card chart-card">
+            <h3>Reading Vs Writing</h3>
+            <img src="reading_vs_writing.png" alt="reading_vs_writing">
+        </div>
+
+
+        <div class="card chart-card">
+            <h3>Score Correlation Heatmap</h3>
+            <img src="score_correlation_heatmap.png" alt="score_correlation_heatmap">
+        </div>
+
+        </section>
+      </div>
+    </body>
+    </html>
